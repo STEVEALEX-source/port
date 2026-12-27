@@ -1,316 +1,137 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Rizwan's corner of the internet</title>
-
-    <script src="https://cdn.tailwindcss.com"></script>
+    <title>rizz | My Portfolio</title>
     <link rel="stylesheet" href="style.css">
-    <script src="script.js" defer></script>
 </head>
-
 <body>
-
     <div class="site">
-
-        <!-- HEADER -->
-
         <header class="header">
-            <div class="logo">★ rizwan's corner ★</div>
-            <p>another website floating around the internet...</p>
-
+            <div class="logo">rizz</div>
+            <p>Student | Technology Enthusiast | Beginner Developer</p>
             <div class="marquee">
-                <span>
-                    WELCOME!! &nbsp; ★ &nbsp; THANKS FOR VISITING
-                    &nbsp; ★ &nbsp; INTERNET EXPLORER VIBES
-                    &nbsp; ★ &nbsp; UNDER CONSTRUCTION??
-                </span>
+                <span>Welcome to my portfolio • ESP32-C3 &amp; retro web builds • Open for feedback</span>
             </div>
         </header>
 
-        <!-- NAVIGATION -->
-
         <nav class="navigation">
-            <a href="#home">HOME</a>
-            <a href="#about">ABOUT</a>
-            <a href="#projects">PROJECTS</a>
-            <a href="#interests">INTERESTS</a>
-            <a href="#guestbook">GUESTBOOK</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#guestbook">Guestbook</a>
+            <a href="#contact">Contact</a>
         </nav>
 
-        <!-- MAIN LAYOUT -->
-
         <div class="layout">
-
-            <!-- SIDEBAR -->
-
             <aside class="sidebar">
-
                 <div class="panel">
-                    <h3>navigation.exe</h3>
-                    <a href="#home">» homepage</a>
-                    <a href="#about">» about me</a>
-                    <a href="#skills">» things i know</a>
-                    <a href="#projects">» my projects</a>
-                    <a href="#interests">» interests</a>
-                    <a href="#guestbook">» guestbook</a>
+                    <h3>Quick Links</h3>
+                    <a href="#about">About Me</a>
+                    <a href="#skills">Skills</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#contact">Contact</a>
+                    <a href="https://github.com/STEVEALEX-source" target="_blank" rel="noopener noreferrer">GitHub</a>
                 </div>
-
                 <div class="panel">
-                    <h3>currently...</h3>
-                    <p>learning HTML</p>
-                    <p>experimenting with ESP32</p>
-                    <p>thinking about space</p>
-                    <p>breaking code accidentally</p>
+                    <h3>Theme</h3>
+                    <div class="button-row">
+                        <button type="button" id="themeToggle" class="retro-button">Dark Mode</button>
+                    </div>
                 </div>
-
-                <div class="panel">
-                    <h3>my links</h3>
-                    <a href="https://github.com/STEVEALEX-source"
-                       target="_blank" rel="noopener">GitHub ↗</a>
-                    <a href="https://github.com/STEVEALEX-source/my-portfoilio"
-                       target="_blank" rel="noopener">My portfolio repo ↗</a>
-                </div>
-
-                <div class="panel">
-                    <h3>site status</h3>
-                    <p>website: online</p>
-                    <p>brain: loading...</p>
-                    <p>bugs: unknown</p>
-                    <p>mood: curious</p>
-                </div>
-
-                <div class="pixel-decoration">
-                    <img
-                        src="https://cataas.com/cat"
-                        alt="Random cat"
-                    >
-                    <p>internet cat approved</p>
-                </div>
-
             </aside>
 
-            <!-- CONTENT -->
-
             <main class="content">
-
-                <section id="home" class="welcome">
-                    <h1>HEY, I'M RIZWAN!!</h1>
-
-                    <p class="subtitle">
-                        welcome to my little corner of the internet :)
-                    </p>
-
-                    <p>
-                        Hello! I'm Rizwan, a student from India who enjoys
-                        programming, electronics, technology and random
-                        scientific ideas.
-                    </p>
-
-                    <p>
-                        I make things, experiment with hardware, learn
-                        programming and occasionally spend hours fixing
-                        something that was working five minutes ago.
-                    </p>
-
-                    <p class="status">● STATUS: ONLINE (probably)</p>
-
-                    <div class="button-row">
-                        <a href="#projects" class="retro-button">
-                            SEE MY STUFF
-                        </a>
-
-                        <a href="https://github.com/STEVEALEX-source"
-                           target="_blank" rel="noopener"
-                           class="retro-button">
-                            MY GITHUB
-                        </a>
-                    </div>
-                </section>
-
-                <hr>
-
                 <section id="about">
-                    <h2>★ ABOUT ME</h2>
-
+                    <h2>About Me</h2>
                     <div class="about">
-                        <img
-                            src="https://github.com/STEVEALEX-source.png"
-                            alt="Rizwan's GitHub profile picture"
-                        >
-
+                        <img src="https://github.com/STEVEALEX-source.png" alt="rizz profile picture" width="100" height="100">
                         <div>
-                            <p><b>Name:</b> Rizwan</p>
-                            <p><b>Location:</b> India</p>
-                            <p><b>Occupation:</b> Student</p>
-                            <p><b>Interests:</b> Technology, physics, coding</p>
-                            <p><b>Current mission:</b> Learn and build stuff.</p>
+                            <p>Hello! I'm rizz, a student from India interested in programming, electronics and technology.</p>
+                            <p>I enjoy experimenting with hardware, learning programming and building small projects.</p>
                         </div>
                     </div>
-
-                    <p>
-                        I like understanding how things work. From
-                        microcontrollers to websites and physics,
-                        there's always something interesting to explore.
-                    </p>
+                    <div class="button-row">
+                        <button type="button" id="quoteButton" class="retro-button">Random Thought</button>
+                    </div>
+                    <p id="quote"></p>
                 </section>
 
                 <hr>
 
                 <section id="skills">
-                    <h2>★ THINGS I'VE EXPLORED</h2>
-
-                    <h3>Programming</h3>
+                    <h2>My Skills</h2>
                     <ul>
                         <li>HTML</li>
                         <li>CSS</li>
-                        <li>JavaScript basics</li>
-                        <li>C basics</li>
-                        <li>Python basics</li>
+                        <li>JavaScript Basics</li>
+                        <li>Python Basics</li>
+                        <li>ESP32 and Arduino</li>
                     </ul>
-
-                    <h3>Electronics</h3>
-                    <ul>
-                        <li>ESP32 and Arduino IDE</li>
-                        <li>Raspberry Pi</li>
-                        <li>OLED displays</li>
-                        <li>I2C communication</li>
-                        <li>Basic circuit debugging</li>
-                    </ul>
-
-                    <p>
-                        Still learning. This list will probably get longer.
-                    </p>
                 </section>
 
                 <hr>
 
                 <section id="projects">
-                    <h2>★ PROJECTS & EXPERIMENTS</h2>
-
+                    <h2>My Projects</h2>
                     <div class="project">
-                        <h3>01. My portfolio</h3>
-                        <p>
-                            My personal website and a place to put
-                            some of my work.
-                        </p>
-                        <a href="https://github.com/STEVEALEX-source/my-portfoilio"
-                           target="_blank" rel="noopener">
-                            visit repository →
-                        </a>
+                        <h3>Personal Portfolio</h3>
+                        <p>A website to introduce myself and showcase my work.</p>
                     </div>
-
                     <div class="project">
-                        <h3>02. ESP32 OLED experiments</h3>
-                        <p>
-                            Working with an ESP32-C3 SuperMini and
-                            a 0.96-inch OLED display.
-                        </p>
+                        <h3>ESP32 OLED Project</h3>
+                        <p>Experimenting with an ESP32-C3 and an OLED display.</p>
                     </div>
-
                     <div class="project">
-                        <h3>03. Space experiments</h3>
-                        <p>
-                            Programming experiments and ideas
-                            inspired by space and science.
-                        </p>
+                        <h3>Magnetic Field Mapper</h3>
+                        <p>A project idea currently in planning.</p>
                     </div>
-
-                    <div class="project">
-                        <h3>04. Magnetic Field Mapper</h3>
-                        <p>
-                            An idea for a device that measures and
-                            visualises magnetic fields using sensors.
-                        </p>
-                        <small>STATUS: PLANNING</small>
-                    </div>
-                </section>
-
-                <hr>
-
-                <section id="interests">
-                    <h2>★ RANDOM INTERESTS</h2>
-
-                    <ul>
-                        <li>Black holes and the universe</li>
-                        <li>Artificial intelligence</li>
-                        <li>Embedded systems</li>
-                        <li>Electronics and hardware</li>
-                        <li>Web development</li>
-                        <li>Physics and mathematics</li>
-                    </ul>
-                </section>
-
-                <hr>
-
-                <section id="random">
-                    <h2>★ RANDOM THOUGHT GENERATOR</h2>
-
-                    <p id="quote">
-                        Click the button. Let's see what happens.
-                    </p>
-
-                    <button id="quoteButton" class="retro-button">
-                        GENERATE THOUGHT
-                    </button>
                 </section>
 
                 <hr>
 
                 <section id="guestbook">
-                    <h2>★ GUESTBOOK</h2>
-
-                    <p>
-                        Remember old websites where visitors left
-                        messages? Here's a tiny version.
-                    </p>
-
+                    <h2>Guestbook</h2>
                     <form id="guestbookForm">
-                        <label for="visitorName">Your name:</label>
-                        <input
-                            id="visitorName"
-                            type="text"
-                            maxlength="30"
-                            placeholder="who are you?"
-                            required
-                        >
-
-                        <label for="visitorMessage">Your message:</label>
-                        <textarea
-                            id="visitorMessage"
-                            rows="3"
-                            maxlength="200"
-                            placeholder="leave something..."
-                            required
-                        ></textarea>
-
-                        <button class="retro-button" type="submit">
-                            SIGN GUESTBOOK
-                        </button>
+                        <label for="visitorName">Name</label>
+                        <input type="text" id="visitorName" name="visitorName">
+                        <label for="visitorMessage">Message</label>
+                        <textarea id="visitorMessage" name="visitorMessage"></textarea>
+                        <button type="submit" class="retro-button">Sign Guestbook</button>
                     </form>
-
-                    <div id="guestbookEntries">
-                        <p><b>Rizwan:</b> welcome to my website!!</p>
-                    </div>
+                    <div id="guestbookEntries"></div>
                 </section>
 
-            </main>
+                <hr>
 
+                <section id="contact">
+                    <h2>Contact Me</h2>
+                    <form id="contactForm" novalidate>
+                        <label for="name">Name:</label>
+                        <input type="text" id="name" name="name">
+
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email">
+                        <p id="emailError" role="alert"></p>
+
+                        <label for="message">Message:</label>
+                        <textarea id="message" name="message"></textarea>
+
+                        <button type="submit" class="retro-button">Submit</button>
+                    </form>
+                    <p>GitHub: <a href="https://github.com/STEVEALEX-source">Visit my GitHub</a></p>
+                </section>
+            </main>
         </div>
 
-        <!-- FOOTER -->
-
         <footer>
-            <p>★ made by rizwan ★</p>
-            <p>thanks for visiting my little corner of the internet.</p>
-            <p>© 2026 | no cookies were harmed.</p>
+            <p>Made by rizz.</p>
+            <p>&copy; 2026</p>
         </footer>
-
     </div>
 
+    <button type="button" id="backToTop" class="retro-button">Back to Top</button>
+    <script src="script.js" defer></script>
 </body>
 </html>
-
