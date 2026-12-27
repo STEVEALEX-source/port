@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>rizz | My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="site">
+        <header class="header">
+            <div class="logo">rizz</div>
+            <p>Student | Technology Enthusiast | Beginner Developer</p>
+            <div class="marquee">
+                <span>Welcome to my portfolio • ESP32-C3 &amp; retro web builds • Open for feedback</span>
+            </div>
+        </header>
+
+        <nav class="navigation">
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#guestbook">Guestbook</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="layout">
+            <aside class="sidebar">
+                <div class="panel">
+                    <h3>Quick Links</h3>
+                    <a href="#about">About Me</a>
+                    <a href="#skills">Skills</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#contact">Contact</a>
+                    <a href="https://github.com/STEVEALEX-source" target="_blank" rel="noopener noreferrer">GitHub</a>
+                </div>
+                <div class="panel">
+                    <h3>Theme</h3>
+                    <div class="button-row">
+                        <button type="button" id="themeToggle" class="retro-button">Dark Mode</button>
+                    </div>
+                </div>
+            </aside>
+
+            <main class="content">
+                <section id="about">
+                    <h2>About Me</h2>
+                    <div class="about">
+                        <img src="https://github.com/STEVEALEX-source.png" alt="rizz profile picture" width="100" height="100">
+                        <div>
+                            <p>Hello! I'm rizz, a student from India interested in programming, electronics and technology.</p>
+                            <p>I enjoy experimenting with hardware, learning programming and building small projects.</p>
+                        </div>
+                    </div>
+                    <div class="button-row">
+                        <button type="button" id="quoteButton" class="retro-button">Random Thought</button>
+                    </div>
+                    <p id="quote"></p>
+                </section>
+
+                <hr>
+
+                <section id="skills">
+                    <h2>My Skills</h2>
+                    <ul>
+                        <li>HTML</li>
+                        <li>CSS</li>
+                        <li>JavaScript Basics</li>
+                        <li>Python Basics</li>
+                        <li>ESP32 and Arduino</li>
+                    </ul>
+                </section>
+
+                <hr>
+
+                <section id="projects">
+                    <h2>My Projects</h2>
+                    <div class="project">
+                        <h3>Personal Portfolio</h3>
+                        <p>A website to introduce myself and showcase my work.</p>
+                    </div>
+                    <div class="project">
+                        <h3>ESP32 OLED Project</h3>
+                        <p>Experimenting with an ESP32-C3 and an OLED display.</p>
+                    </div>
+                    <div class="project">
+                        <h3>Magnetic Field Mapper</h3>
+                        <p>A project idea currently in planning.</p>
+                    </div>
+                </section>
+
+                <hr>
+
+                <section id="guestbook">
+                    <h2>Guestbook</h2>
+                    <form id="guestbookForm">
+                        <label for="visitorName">Name</label>
+                        <input type="text" id="visitorName" name="visitorName">
+                        <label for="visitorMessage">Message</label>
+                        <textarea id="visitorMessage" name="visitorMessage"></textarea>
+                        <button type="submit" class="retro-button">Sign Guestbook</button>
+                    </form>
+                    <div id="guestbookEntries"></div>
+                </section>
+
+                <hr>
+
+                <section id="contact">
+                    <h2>Contact Me</h2>
+                    <form id="contactForm" novalidate>
+                        <label for="name">Name:</label>
+                        <input type="text" id="name" name="name">
+
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email">
+                        <p id="emailError" role="alert"></p>
+
+                        <label for="message">Message:</label>
+                        <textarea id="message" name="message"></textarea>
+
+                        <button type="submit" class="retro-button">Submit</button>
+                    </form>
+                    <p>GitHub: <a href="https://github.com/STEVEALEX-source">Visit my GitHub</a></p>
+                </section>
+            </main>
+        </div>
+
+        <footer>
+            <p>Made by rizz.</p>
+            <p>&copy; 2026</p>
+        </footer>
+    </div>
+
+    <button type="button" id="backToTop" class="retro-button">Back to Top</button>
+    <script src="script.js" defer></script>
+</body>
+</html>
