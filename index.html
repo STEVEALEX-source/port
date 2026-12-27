@@ -1,117 +1,316 @@
+
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>rizz | My Portfolio</title>
+
+    <title>Rizwan's corner of the internet</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 
 <body>
 
-    <header>
-        <h1>rizz</h1>
-        <p>Student | Technology Enthusiast | Beginner Developer</p>
-    </header>
+    <div class="site">
 
-    <nav>
-        <a href="#about">About</a> |
-        <a href="#skills">Skills</a> |
-        <a href="#projects">Projects</a> |
-        <a href="#contact">Contact</a>
-    </nav>
+        <!-- HEADER -->
 
-    <hr>
+        <header class="header">
+            <div class="logo">★ rizwan's corner ★</div>
+            <p>another website floating around the internet...</p>
 
-    <main>
+            <div class="marquee">
+                <span>
+                    WELCOME!! &nbsp; ★ &nbsp; THANKS FOR VISITING
+                    &nbsp; ★ &nbsp; INTERNET EXPLORER VIBES
+                    &nbsp; ★ &nbsp; UNDER CONSTRUCTION??
+                </span>
+            </div>
+        </header>
 
-        <section id="about">
-            <h2>About Me</h2>
+        <!-- NAVIGATION -->
 
-            <img
-                src="https://github.com/STEVEALEX-source.png"
-                alt="rizz profile picture"
-                width="120"
-            >
+        <nav class="navigation">
+            <a href="#home">HOME</a>
+            <a href="#about">ABOUT</a>
+            <a href="#projects">PROJECTS</a>
+            <a href="#interests">INTERESTS</a>
+            <a href="#guestbook">GUESTBOOK</a>
+        </nav>
 
-            <p>
-                Hello! I'm rizz, a student from India interested
-                in programming, electronics and technology.
-            </p>
+        <!-- MAIN LAYOUT -->
 
-            <p>
-                I enjoy experimenting with hardware, learning
-                programming and building small projects.
-            </p>
-        </section>
+        <div class="layout">
 
-        <hr>
+            <!-- SIDEBAR -->
 
-        <section id="skills">
-            <h2>My Skills</h2>
+            <aside class="sidebar">
 
-            <ul>
-                <li>HTML</li>
-                <li>CSS</li>
-                <li>JavaScript Basics</li>
-                <li>Python Basics</li>
-                <li>ESP32 and Arduino</li>
-            </ul>
-        </section>
+                <div class="panel">
+                    <h3>navigation.exe</h3>
+                    <a href="#home">» homepage</a>
+                    <a href="#about">» about me</a>
+                    <a href="#skills">» things i know</a>
+                    <a href="#projects">» my projects</a>
+                    <a href="#interests">» interests</a>
+                    <a href="#guestbook">» guestbook</a>
+                </div>
 
-        <hr>
+                <div class="panel">
+                    <h3>currently...</h3>
+                    <p>learning HTML</p>
+                    <p>experimenting with ESP32</p>
+                    <p>thinking about space</p>
+                    <p>breaking code accidentally</p>
+                </div>
 
-        <section id="projects">
-            <h2>My Projects</h2>
+                <div class="panel">
+                    <h3>my links</h3>
+                    <a href="https://github.com/STEVEALEX-source"
+                       target="_blank" rel="noopener">GitHub ↗</a>
+                    <a href="https://github.com/STEVEALEX-source/my-portfoilio"
+                       target="_blank" rel="noopener">My portfolio repo ↗</a>
+                </div>
 
-            <h3>Personal Portfolio</h3>
-            <p>A website to introduce myself and showcase my work.</p>
+                <div class="panel">
+                    <h3>site status</h3>
+                    <p>website: online</p>
+                    <p>brain: loading...</p>
+                    <p>bugs: unknown</p>
+                    <p>mood: curious</p>
+                </div>
 
-            <h3>ESP32 OLED Project</h3>
-            <p>Experimenting with an ESP32-C3 and an OLED display.</p>
+                <div class="pixel-decoration">
+                    <img
+                        src="https://cataas.com/cat"
+                        alt="Random cat"
+                    >
+                    <p>internet cat approved</p>
+                </div>
 
-            <h3>Magnetic Field Mapper</h3>
-            <p>A project idea currently in planning.</p>
-        </section>
+            </aside>
 
-        <hr>
+            <!-- CONTENT -->
 
-        <section id="contact">
-            <h2>Contact Me</h2>
+            <main class="content">
 
-            <form>
-                <label for="name">Name:</label>
-                <input type="text" id="name" name="name">
-                <br><br>
+                <section id="home" class="welcome">
+                    <h1>HEY, I'M RIZWAN!!</h1>
 
-                <label for="email">Email:</label>
-                <input type="email" id="email" name="email">
-                <br><br>
+                    <p class="subtitle">
+                        welcome to my little corner of the internet :)
+                    </p>
 
-                <label for="message">Message:</label>
-                <textarea id="message" name="message"></textarea>
-                <br><br>
+                    <p>
+                        Hello! I'm Rizwan, a student from India who enjoys
+                        programming, electronics, technology and random
+                        scientific ideas.
+                    </p>
 
-                <button type="submit">Submit</button>
-            </form>
+                    <p>
+                        I make things, experiment with hardware, learn
+                        programming and occasionally spend hours fixing
+                        something that was working five minutes ago.
+                    </p>
 
-            <p>
-                GitHub:
-                <a href="https://github.com/STEVEALEX-source">
-                    Visit my GitHub
-                </a>
-            </p>
-        </section>
+                    <p class="status">● STATUS: ONLINE (probably)</p>
 
-    </main>
+                    <div class="button-row">
+                        <a href="#projects" class="retro-button">
+                            SEE MY STUFF
+                        </a>
 
-    <hr>
+                        <a href="https://github.com/STEVEALEX-source"
+                           target="_blank" rel="noopener"
+                           class="retro-button">
+                            MY GITHUB
+                        </a>
+                    </div>
+                </section>
 
-    <footer>
-        <p>Made by rizz.</p>
-        <p>&copy; 2026</p>
-    </footer>
+                <hr>
+
+                <section id="about">
+                    <h2>★ ABOUT ME</h2>
+
+                    <div class="about">
+                        <img
+                            src="https://github.com/STEVEALEX-source.png"
+                            alt="Rizwan's GitHub profile picture"
+                        >
+
+                        <div>
+                            <p><b>Name:</b> Rizwan</p>
+                            <p><b>Location:</b> India</p>
+                            <p><b>Occupation:</b> Student</p>
+                            <p><b>Interests:</b> Technology, physics, coding</p>
+                            <p><b>Current mission:</b> Learn and build stuff.</p>
+                        </div>
+                    </div>
+
+                    <p>
+                        I like understanding how things work. From
+                        microcontrollers to websites and physics,
+                        there's always something interesting to explore.
+                    </p>
+                </section>
+
+                <hr>
+
+                <section id="skills">
+                    <h2>★ THINGS I'VE EXPLORED</h2>
+
+                    <h3>Programming</h3>
+                    <ul>
+                        <li>HTML</li>
+                        <li>CSS</li>
+                        <li>JavaScript basics</li>
+                        <li>C basics</li>
+                        <li>Python basics</li>
+                    </ul>
+
+                    <h3>Electronics</h3>
+                    <ul>
+                        <li>ESP32 and Arduino IDE</li>
+                        <li>Raspberry Pi</li>
+                        <li>OLED displays</li>
+                        <li>I2C communication</li>
+                        <li>Basic circuit debugging</li>
+                    </ul>
+
+                    <p>
+                        Still learning. This list will probably get longer.
+                    </p>
+                </section>
+
+                <hr>
+
+                <section id="projects">
+                    <h2>★ PROJECTS & EXPERIMENTS</h2>
+
+                    <div class="project">
+                        <h3>01. My portfolio</h3>
+                        <p>
+                            My personal website and a place to put
+                            some of my work.
+                        </p>
+                        <a href="https://github.com/STEVEALEX-source/my-portfoilio"
+                           target="_blank" rel="noopener">
+                            visit repository →
+                        </a>
+                    </div>
+
+                    <div class="project">
+                        <h3>02. ESP32 OLED experiments</h3>
+                        <p>
+                            Working with an ESP32-C3 SuperMini and
+                            a 0.96-inch OLED display.
+                        </p>
+                    </div>
+
+                    <div class="project">
+                        <h3>03. Space experiments</h3>
+                        <p>
+                            Programming experiments and ideas
+                            inspired by space and science.
+                        </p>
+                    </div>
+
+                    <div class="project">
+                        <h3>04. Magnetic Field Mapper</h3>
+                        <p>
+                            An idea for a device that measures and
+                            visualises magnetic fields using sensors.
+                        </p>
+                        <small>STATUS: PLANNING</small>
+                    </div>
+                </section>
+
+                <hr>
+
+                <section id="interests">
+                    <h2>★ RANDOM INTERESTS</h2>
+
+                    <ul>
+                        <li>Black holes and the universe</li>
+                        <li>Artificial intelligence</li>
+                        <li>Embedded systems</li>
+                        <li>Electronics and hardware</li>
+                        <li>Web development</li>
+                        <li>Physics and mathematics</li>
+                    </ul>
+                </section>
+
+                <hr>
+
+                <section id="random">
+                    <h2>★ RANDOM THOUGHT GENERATOR</h2>
+
+                    <p id="quote">
+                        Click the button. Let's see what happens.
+                    </p>
+
+                    <button id="quoteButton" class="retro-button">
+                        GENERATE THOUGHT
+                    </button>
+                </section>
+
+                <hr>
+
+                <section id="guestbook">
+                    <h2>★ GUESTBOOK</h2>
+
+                    <p>
+                        Remember old websites where visitors left
+                        messages? Here's a tiny version.
+                    </p>
+
+                    <form id="guestbookForm">
+                        <label for="visitorName">Your name:</label>
+                        <input
+                            id="visitorName"
+                            type="text"
+                            maxlength="30"
+                            placeholder="who are you?"
+                            required
+                        >
+
+                        <label for="visitorMessage">Your message:</label>
+                        <textarea
+                            id="visitorMessage"
+                            rows="3"
+                            maxlength="200"
+                            placeholder="leave something..."
+                            required
+                        ></textarea>
+
+                        <button class="retro-button" type="submit">
+                            SIGN GUESTBOOK
+                        </button>
+                    </form>
+
+                    <div id="guestbookEntries">
+                        <p><b>Rizwan:</b> welcome to my website!!</p>
+                    </div>
+                </section>
+
+            </main>
+
+        </div>
+
+        <!-- FOOTER -->
+
+        <footer>
+            <p>★ made by rizwan ★</p>
+            <p>thanks for visiting my little corner of the internet.</p>
+            <p>© 2026 | no cookies were harmed.</p>
+        </footer>
+
+    </div>
 
 </body>
 </html>
+
