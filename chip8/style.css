@@ -1,0 +1,280 @@
+
+body {
+    background-color: #252b48;
+    background-image:
+        radial-gradient(#394363 1px, transparent 1px);
+    background-size: 12px 12px;
+    color: #222;
+    font-family: Verdana, Arial, sans-serif;
+    font-size: 13px;
+    margin: 0;
+    padding: 20px 10px;
+}
+
+.site {
+    max-width: 950px;
+    margin: auto;
+    background: #d9d7c8;
+    border: 3px ridge #aaa;
+    padding: 10px;
+    box-shadow: 5px 5px 0 #11172c;
+}
+
+.header {
+    background: #303d73;
+    color: white;
+    text-align: center;
+    padding: 20px 10px;
+    border: 2px ridge #aab3d0;
+}
+
+.logo {
+    font-family: Georgia, serif;
+    font-size: 30px;
+    font-weight: bold;
+    text-shadow: 2px 2px #111;
+}
+
+.header p {
+    font-size: 11px;
+}
+
+.marquee {
+    overflow: hidden;
+    white-space: nowrap;
+    background: #111;
+    color: #8dff8d;
+    padding: 6px;
+    margin-top: 15px;
+}
+
+.marquee span {
+    display: inline-block;
+    animation: scroll 18s linear infinite;
+}
+
+@keyframes scroll {
+    from { transform: translateX(100%); }
+    to { transform: translateX(-100%); }
+}
+
+.navigation {
+    background: #b7b5a5;
+    border: 2px outset white;
+    padding: 10px;
+    text-align: center;
+    margin: 10px 0;
+}
+
+.navigation a {
+    margin: 0 8px;
+    font-weight: bold;
+    color: #000080;
+}
+
+.layout {
+    display: grid;
+    grid-template-columns: 210px 1fr;
+    gap: 12px;
+}
+
+.sidebar,
+.content {
+    background: #eeecdf;
+    border: 2px inset #aaa;
+    padding: 12px;
+}
+
+.panel {
+    background: #d4d2c3;
+    border: 1px solid #999;
+    padding: 10px;
+    margin-bottom: 12px;
+}
+
+.panel h3 {
+    background: #303d73;
+    color: white;
+    padding: 6px;
+    margin: -10px -10px 10px;
+    font-size: 12px;
+}
+
+.panel a {
+    display: block;
+    margin: 8px 0;
+}
+
+a {
+    color: #0000aa;
+}
+
+a:hover {
+    color: #d00000;
+    text-decoration: underline;
+}
+
+.pixel-decoration {
+    text-align: center;
+    font-size: 10px;
+}
+
+.pixel-decoration img {
+    width: 100%;
+    image-rendering: auto;
+}
+
+.content h1 {
+    font-family: Georgia, serif;
+    color: #28376e;
+    font-size: 27px;
+}
+
+.content h2 {
+    color: #28376e;
+    font-size: 17px;
+    border-bottom: 1px dashed #888;
+    padding-bottom: 7px;
+}
+
+.content h3 {
+    font-size: 13px;
+    color: #333;
+}
+
+.content p,
+.content li {
+    line-height: 1.7;
+}
+
+.content section {
+    padding: 8px 3px;
+    scroll-margin-top: 15px;
+}
+
+hr {
+    border: 0;
+    border-top: 1px dashed #888;
+    margin: 18px 0;
+}
+
+.status {
+    color: green;
+    font-weight: bold;
+}
+
+.button-row {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.retro-button {
+    display: inline-block;
+    background: #c5c5c5;
+    color: #000;
+    border: 2px outset white;
+    padding: 7px 12px;
+    font-size: 11px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.retro-button:active {
+    border-style: inset;
+}
+
+.about {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    margin: 12px 0;
+}
+
+.about img {
+    width: 100px;
+    height: 100px;
+    border: 3px ridge #aaa;
+    object-fit: cover;
+}
+
+.project {
+    border: 1px dotted #999;
+    padding: 10px;
+    margin: 10px 0;
+    background: #e3e1d4;
+}
+
+.project h3 {
+    margin-top: 0;
+}
+
+.project small {
+    color: green;
+    font-weight: bold;
+}
+
+#quote {
+    font-family: Georgia, serif;
+    font-style: italic;
+    color: #343c73;
+}
+
+form input,
+form textarea {
+    display: block;
+    width: 95%;
+    margin: 6px 0 12px;
+    padding: 7px;
+    border: 2px inset #aaa;
+    font-family: Arial, sans-serif;
+    background: white;
+    color: #222;
+}
+
+#guestbookEntries {
+    background: white;
+    border: 1px solid #aaa;
+    padding: 10px;
+    margin-top: 15px;
+}
+
+footer {
+    text-align: center;
+    background: #303d73;
+    color: white;
+    padding: 15px;
+    margin-top: 12px;
+    font-size: 11px;
+}
+
+@media (max-width: 650px) {
+    body {
+        padding: 8px 4px;
+    }
+
+    .layout {
+        grid-template-columns: 1fr;
+    }
+
+    .sidebar {
+        order: 2;
+    }
+
+    .content {
+        order: 1;
+    }
+
+    .logo {
+        font-size: 23px;
+    }
+
+    .about {
+        flex-direction: column;
+    }
+
+    .navigation a {
+        display: inline-block;
+        margin: 5px;
+    }
+}
